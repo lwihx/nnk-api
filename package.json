@@ -1,0 +1,5 @@
+{
+  "name": "nnk-api",
+  "version": "1.0.0",
+  "description": "GLM-4.7-Flash API proxy for Vercel"
+}
